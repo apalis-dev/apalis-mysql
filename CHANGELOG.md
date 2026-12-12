@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- *deps(deps)*: bump env_logger from 0.11.12 to 0.11.13 ([#135](https://github.com/apalis-dev/apalis-mysql/pull/135))
 ## [1.4.0](https://github.com/apalis-dev/apalis-mysql/releases/tag/v1.4.0)
 
 - *ci(deps)*: bump cargo-bins/cargo-binstall from 1.28.0 to 1.29.0 ([#131](https://github.com/apalis-dev/apalis-mysql/pull/131))
