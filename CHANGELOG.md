@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- *deps(deps)*: bump serde from 1.0.229 to 1.0.230 ([#134](https://github.com/apalis-dev/apalis-mysql/pull/134))
 ## [1.4.0](https://github.com/apalis-dev/apalis-mysql/releases/tag/v1.4.0)
 
 - *ci(deps)*: bump cargo-bins/cargo-binstall from 1.28.0 to 1.29.0 ([#131](https://github.com/apalis-dev/apalis-mysql/pull/131))
