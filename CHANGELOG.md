@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## [1.5.0](https://github.com/apalis-dev/apalis-mysql/releases/tag/v1.5.0)
+
 - *deps(deps)*: bump serde_json from 1.0.154 to 1.0.157 ([#133](https://github.com/apalis-dev/apalis-mysql/pull/133))
 ## [1.4.0](https://github.com/apalis-dev/apalis-mysql/releases/tag/v1.4.0)
 
