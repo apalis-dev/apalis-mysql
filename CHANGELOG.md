@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- *deps(deps)*: bump thiserror from 2.0.21 to 2.0.22 ([#140](https://github.com/apalis-dev/apalis-mysql/pull/140))
 ## [1.6.0](https://github.com/apalis-dev/apalis-mysql/releases/tag/v1.6.0)
 
 - *ci(deps)*: bump cargo-bins/cargo-binstall from 1.29.0 to 1.30.0 ([#137](https://github.com/apalis-dev/apalis-mysql/pull/137))
