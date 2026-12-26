@@ -2,6 +2,7 @@
 
 ## [Unreleased]
 
+- *ci(deps)*: bump cargo-bins/cargo-binstall from 1.30.0 to 1.31.0 ([#139](https://github.com/apalis-dev/apalis-mysql/pull/139))
 ## [1.6.0](https://github.com/apalis-dev/apalis-mysql/releases/tag/v1.6.0)
 
 - *ci(deps)*: bump cargo-bins/cargo-binstall from 1.29.0 to 1.30.0 ([#137](https://github.com/apalis-dev/apalis-mysql/pull/137))
